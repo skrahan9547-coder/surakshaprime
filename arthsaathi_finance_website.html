@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#071a2e">
+<meta name="description" content="ArthSaathi helps you understand money with practical finance guides, loan and EMI calculators, savings tools and investing education.">
+<title>ArthSaathi | Make Smarter Money Moves</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#071a2e;--navy2:#0d2943;--ink:#12243a;--muted:#66778b;--line:#e4ebf2;--paper:#f5f8fb;--white:#fff;--green:#12b886;--green2:#087f5b;--blue:#2764e7;--gold:#ffbf47;--shadow:0 18px 50px rgba(8,30,54,.09);--radius:22px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:"DM Sans",sans-serif;color:var(--ink);background:#fff}a{text-decoration:none;color:inherit}button,input,select{font:inherit}.wrap{width:min(1160px,calc(100% - 40px));margin:auto}.topline{background:#041323;color:#c7d5e4;font-size:12px;padding:9px 0}.topline .wrap{display:flex;justify-content:space-between;gap:12px}.nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}.navin{height:76px;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:11px;font-family:Manrope,sans-serif;font-weight:800;font-size:22px;letter-spacing:-.8px}.brandmark{width:39px;height:39px;border-radius:13px;background:linear-gradient(145deg,#16c997,#087f5b);display:grid;place-items:center;color:#fff;font-size:21px;box-shadow:0 7px 18px #12b88644}.brand em{font-style:normal;color:var(--green2)}.links{display:flex;align-items:center;gap:27px;font-size:14px;font-weight:700;color:#42546a}.links a:hover{color:var(--green2)}.navcta,.btn{border:0;border-radius:12px;background:var(--green);color:#062d25;padding:12px 18px;font-weight:800;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:8px}.navcta:hover,.btn:hover{background:#28d6a5;transform:translateY(-1px)}.menu{display:none;background:none;border:0;font-size:25px}.hero{background:radial-gradient(circle at 82% 25%,#174b60 0,transparent 34%),linear-gradient(120deg,#06182b,#0b2b42 62%,#073d42);color:white;padding:76px 0 64px;overflow:hidden}.hero-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:50px;align-items:center}.eyebrow{display:inline-flex;gap:8px;align-items:center;padding:8px 13px;border:1px solid #ffffff27;border-radius:100px;background:#ffffff0d;color:#b8f5df;font-size:12px;font-weight:700}.dot{width:7px;height:7px;background:#29d99f;border-radius:50%;box-shadow:0 0 0 5px #29d99f20}.hero h1{font:800 clamp(38px,5vw,62px)/1.07 Manrope,sans-serif;letter-spacing:-2.7px;margin:22px 0}.hero h1 span{color:#5ce0b1}.hero p{color:#c3d3df;font-size:17px;line-height:1.75;max-width:610px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin:27px 0}.btn.secondary{background:#ffffff12;color:white;border:1px solid #ffffff35}.trust{display:flex;gap:22px;flex-wrap:wrap;color:#b8cbd8;font-size:12px;margin-top:27px}.hero-card{background:#fff;color:var(--ink);border-radius:26px;padding:25px;box-shadow:0 25px 70px #0005;transform:rotate(1deg)}.cardtop{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px}.cardtop small{color:var(--muted);font-weight:700}.balance{font:800 34px Manrope,sans-serif;letter-spacing:-1px}.positive{color:var(--green2);font-size:13px;font-weight:800}.chart{height:125px;margin:15px 0 18px;background:linear-gradient(180deg,#d9f8ed,#fff);border-radius:15px;position:relative;overflow:hidden}.chart svg{width:100%;height:100%}.mini-stats{display:grid;grid-template-columns:1fr 1fr;gap:12px}.mini{background:#f4f8fa;border-radius:13px;padding:13px}.mini span{font-size:11px;color:var(--muted)}.mini strong{display:block;font-size:17px;margin-top:5px}.adband{padding:20px 0;background:#f8fafc;border-bottom:1px solid var(--line)}.adlabel{display:flex;justify-content:space-between;width:100%;max-width:760px;margin:0 auto 8px;color:#99a6b3;font-size:9px;letter-spacing:1.5px;text-transform:uppercase}.adbox{margin:auto;display:flex;align-items:center;justify-content:center;overflow:hidden;min-height:90px;max-width:760px;background:#fff;border:1px dashed #d7e0e8;border-radius:13px}.section{padding:74px 0}.section.soft{background:var(--paper)}.section-head{display:flex;align-items:end;justify-content:space-between;gap:25px;margin-bottom:30px}.kicker{color:var(--green2);font-size:11px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase}.section h2{font:800 clamp(27px,3vw,39px)/1.15 Manrope,sans-serif;letter-spacing:-1.3px;margin:10px 0}.sub{color:var(--muted);line-height:1.7;max-width:620px}.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.feature,.article,.toolcard{background:white;border:1px solid var(--line);border-radius:20px;padding:23px;box-shadow:0 5px 20px #0b27400a}.feature-icon{width:48px;height:48px;border-radius:15px;background:#e6fbf3;color:var(--green2);display:grid;place-items:center;font-size:23px;margin-bottom:18px}.feature h3,.article h3,.toolcard h3{font:800 18px Manrope,sans-serif;margin:0 0 9px}.feature p,.article p,.toolcard p{color:var(--muted);font-size:14px;line-height:1.65;margin:0}.read{display:inline-block;margin-top:16px;color:var(--green2);font-size:13px;font-weight:800}.tools-layout{display:grid;grid-template-columns:.75fr 1.25fr;gap:24px;align-items:start}.tool-tabs{display:grid;gap:10px}.tab{border:1px solid var(--line);background:#fff;padding:15px 17px;border-radius:13px;text-align:left;font-weight:800;color:#526477;cursor:pointer}.tab.active{border-color:#9ce7cd;background:#edfcf6;color:#087f5b}.calc{background:#fff;border:1px solid var(--line);border-radius:22px;padding:27px;box-shadow:var(--shadow)}.calc h3{font:800 22px Manrope;margin:0 0 7px}.calc .hint{color:var(--muted);font-size:13px;margin:0 0 22px}.fields{display:grid;grid-template-columns:1fr 1fr;gap:16px}.field label{display:block;font-size:12px;color:#66778b;font-weight:800;margin-bottom:7px}.field input,.field select{width:100%;padding:13px;border:1px solid #dce5ed;border-radius:11px;outline:none;background:#fbfdff}.field input:focus,.field select:focus{border-color:var(--green)}.result{margin-top:20px;padding:19px;border-radius:15px;background:linear-gradient(120deg,#e9fbf3,#f1f8ff);display:flex;justify-content:space-between;align-items:center;gap:12px}.result small{color:#617487}.result strong{display:block;font:800 25px Manrope;color:#087f5b;margin-top:4px}.result .btn{font-size:12px;padding:10px 13px}.articles{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.article .tag{font-size:10px;color:var(--green2);font-weight:800;text-transform:uppercase;letter-spacing:1px}.article h3{margin-top:12px}.ad-tall{display:flex;justify-content:center;align-items:center;min-height:620px;background:#fff;border:1px dashed #d7e0e8;border-radius:18px;padding:10px}.sponsor{background:#f7fafc;padding:35px 0;border-block:1px solid var(--line)}.sponsor-inner{display:flex;align-items:center;justify-content:center;gap:24px;flex-wrap:wrap}.sponsor-copy{max-width:280px}.sponsor-copy strong{font:800 19px Manrope}.sponsor-copy p{font-size:12px;color:var(--muted);line-height:1.5}.faq{max-width:850px;margin:auto}.faq details{border-bottom:1px solid var(--line);padding:18px 0}.faq summary{font-weight:800;cursor:pointer}.faq p{color:var(--muted);line-height:1.7;font-size:14px}.disclaimer{background:#fff8e8;border:1px solid #f5dfad;border-radius:14px;padding:16px;color:#75551c;font-size:12px;line-height:1.6;margin-top:25px}.footer{background:#06182b;color:#b7c8d6;padding:55px 0 25px}.footgrid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:35px}.footer .brand{color:#fff}.footer p,.footer a{font-size:13px;line-height:1.8;color:#a9bdcb}.footer h4{color:white;margin:5px 0 12px}.footlinks{display:grid;gap:5px}.copyright{border-top:1px solid #ffffff20;margin-top:35px;padding-top:20px;font-size:11px;color:#7991a4}.mobile-menu{display:none}
+@media(max-width:850px){.hero-grid,.tools-layout{grid-template-columns:1fr}.hero-card{max-width:480px;transform:none}.grid3,.articles{grid-template-columns:1fr 1fr}.links{display:none}.menu{display:block}.mobile-menu.open{display:grid;gap:12px;padding:0 20px 18px;background:#fff}.mobile-menu a{font-weight:700;color:#526477}.footgrid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.wrap{width:min(100% - 28px,1160px)}.topline .wrap{justify-content:center}.topline .wrap span:last-child{display:none}.navin{height:66px}.brand{font-size:19px}.hero{padding:54px 0 46px}.hero h1{letter-spacing:-1.8px}.hero p{font-size:15px}.hero-card{padding:19px}.section{padding:54px 0}.section-head{display:block}.grid3,.articles{grid-template-columns:1fr}.fields{grid-template-columns:1fr}.calc{padding:20px}.result{align-items:flex-start;flex-direction:column}.footgrid{grid-template-columns:1fr}.adbox{min-height:65px}.ad-tall{min-height:300px}}
+</style>
+</head>
+<body>
+<div class="topline"><div class="wrap"><span>✦ Financial clarity for a stronger tomorrow</span><span>Educational tools • Independent guides • Updated regularly</span></div></div>
+<header class="nav">
+ <div class="wrap navin">
+  <a class="brand" href="#"><span class="brandmark">₹</span><span>Arth<em>Saathi</em></span></a>
+  <nav class="links"><a href="#learn">Learn</a><a href="#tools">Calculators</a><a href="#guides">Money Guides</a><a href="#about">About</a></nav>
+  <a class="navcta" href="#tools">Explore free tools <span>→</span></a>
+  <button class="menu" id="menuBtn" aria-label="Open menu">☰</button>
+ </div>
+ <nav class="mobile-menu" id="mobileMenu"><a href="#learn">Learn</a><a href="#tools">Calculators</a><a href="#guides">Money Guides</a><a href="#about">About</a></nav>
+</header>
+<main>
+<section class="hero"><div class="wrap hero-grid">
+ <div><span class="eyebrow"><i class="dot"></i> YOUR EVERYDAY MONEY COMPANION</span>
+  <h1>Make your money work <span>smarter.</span></h1>
+  <p>Clear financial explainers, practical calculators and easy-to-follow guides to help you make more confident decisions about saving, borrowing and investing.</p>
+  <div class="hero-actions"><a class="btn" href="#tools">Try free calculators <b>↗</b></a><a class="btn secondary" href="#learn">Explore money guides</a></div>
+  <div class="trust"><span>✓ Simple, jargon-free learning</span><span>✓ Free planning tools</span><span>✓ Made for everyday decisions</span></div>
+ </div>
+ <div class="hero-card">
+  <div class="cardtop"><div><small>YOUR MONEY SNAPSHOT</small><div style="font-weight:800;font-size:18px;margin-top:4px">Build better habits</div></div><span style="font-size:25px">✦</span></div>
+  <div style="font-size:12px;color:#7a8a9a">Illustrative monthly savings goal</div><div class="balance">₹10,000 <span class="positive">/ month</span></div>
+  <div class="chart"><svg viewBox="0 0 400 130" preserveAspectRatio="none"><path d="M0 105 C35 98 50 108 78 82 S125 91 150 66 S195 83 225 52 S270 61 300 38 S355 47 400 10 L400 130 L0 130Z" fill="#b8f1dc" opacity=".7"/><path d="M0 105 C35 98 50 108 78 82 S125 91 150 66 S195 83 225 52 S270 61 300 38 S355 47 400 10" fill="none" stroke="#0ca678" stroke-width="4" stroke-linecap="round"/></svg></div>
+  <div class="mini-stats"><div class="mini"><span>Emergency fund target</span><strong>6 months</strong></div><div class="mini"><span>Planning starts with</span><strong>One small step</strong></div></div>
+  <div style="font-size:10px;color:#8795a3;margin-top:13px">Illustration only • Not a financial projection</div>
+ </div>
+</div></section>
+
+<!-- Top responsive ad slot -->
+<section class="adband"><div class="wrap"><div class="adlabel"><span>Advertisement</span><span>Sponsored placement</span></div><div class="adbox" style="min-height:100px">
+  <div class="desktop-ad" style="width:728px;max-width:100%;min-height:90px;display:flex;justify-content:center;align-items:center;overflow:hidden">
+   <script>atOptions={'key':'aea58dcfb5723877cd8a5a7b5a5b442d','format':'iframe','height':90,'width':728,'params':{}};</script>
+   <script data-cfasync="false" src="https://brijmohan.org/22/aea58dcfb5723877cd8a5a7b5a5b442d"></script>
+  </div>
+  <div class="mobile-ad" style="display:none;width:320px;max-width:100%;min-height:50px;justify-content:center;align-items:center;overflow:hidden">
+   <script>atOptions={'key':'80790b67558b030acd1a895278ca51da','format':'iframe','height':50,'width':320,'params':{}};</script>
+   <script data-cfasync="false" src="https://brijmohan.org/22/80790b67558b030acd1a895278ca51da"></script>
+  </div>
+</div></div></section>
+<script>
+(function(){var m=window.matchMedia('(max-width:560px)');function choose(){var d=document.querySelector('.desktop-ad'),s=document.querySelector('.mobile-ad');if(d&&s){d.style.display=m.matches?'none':'flex';s.style.display=m.matches?'flex':'none'}}choose();if(m.addEventListener)m.addEventListener('change',choose);else m.addListener(choose)})();
+</script>
+
+<section class="section" id="learn"><div class="wrap">
+ <div class="section-head"><div><div class="kicker">A clearer way to manage money</div><h2>Start with the money basics</h2><p class="sub">Understand the building blocks of personal finance at your own pace. Learn the terms, compare your options and plan your next move.</p></div></div>
+ <div class="grid3">
+  <article class="feature"><div class="feature-icon">◈</div><h3>Save with a purpose</h3><p>Learn how to build an emergency fund, set goals and create a realistic monthly saving routine.</p><a class="read" href="#guides">Explore saving →</a></article>
+  <article class="feature"><div class="feature-icon">↗</div><h3>Understand investing</h3><p>Get familiar with risk, diversification, SIPs and long-term investing concepts before making decisions.</p><a class="read" href="#guides">Explore investing →</a></article>
+  <article class="feature"><div class="feature-icon">▤</div><h3>Borrow more wisely</h3><p>Understand interest rates, loan tenure, credit scores and the real cost of monthly repayments.</p><a class="read" href="#tools">Calculate an EMI →</a></article>
+ </div>
+</div></section>
+
+<section class="section soft" id="tools"><div class="wrap">
+ <div class="section-head"><div><div class="kicker">Free planning tools</div><h2>Make the numbers simple</h2><p class="sub">Try these calculators with your own estimates. Results are illustrative and do not represent an offer or guaranteed outcome.</p></div></div>
+ <div class="tools-layout">
+  <div class="tool-tabs">
+   <button class="tab active" data-tool="emi">🏠 Loan EMI calculator</button>
+   <button class="tab" data-tool="sip">📈 SIP growth calculator</button>
+   <button class="tab" data-tool="save">🎯 Savings goal calculator</button>
+  </div>
+  <div class="calc">
+   <div id="emiTool">
+    <h3>Loan EMI calculator</h3><p class="hint">Estimate your monthly loan repayment.</p>
+    <div class="fields">
+     <div class="field"><label for="loan">Loan amount (₹)</label><input id="loan" type="number" min="1000" value="1000000"></div>
+     <div class="field"><label for="rate">Annual interest rate (%)</label><input id="rate" type="number" min="0" max="60" step=".1" value="9"></div>
+     <div class="field"><label for="years">Loan tenure (years)</label><input id="years" type="number" min="1" max="40" value="10"></div>
+    </div>
+    <div class="result"><div><small>Estimated monthly EMI</small><strong id="emiResult">₹12,668</strong><small id="emiExtra">Total interest: ₹5,20,160</small></div><button class="btn" onclick="calculateEMI()">Recalculate</button></div>
+   </div>
+   <div id="sipTool" hidden>
+    <h3>SIP growth calculator</h3><p class="hint">See how regular monthly contributions may grow at an assumed return.</p>
+    <div class="fields">
+     <div class="field"><label for="sip">Monthly investment (₹)</label><input id="sip" type="number" min="100" value="3000"></div>
+     <div class="field"><label for="sipRate">Assumed annual return (%)</label><input id="sipRate" type="number" min="0" max="40" step=".5" value="10"></div>
+     <div class="field"><label for="sipYears">Duration (years)</label><input id="sipYears" type="number" min="1" max="50" value="15"></div>
+    </div>
+    <div class="result"><div><small>Illustrative future value</small><strong id="sipResult">₹12,43,000</strong><small id="sipExtra">Invested amount: ₹5,40,000</small></div><button class="btn" onclick="calculateSIP()">Recalculate</button></div>
+   </div>
+   <div id="saveTool" hidden>
+    <h3>Savings goal calculator</h3><p class="hint">Estimate how much to set aside each month for a target.</p>
+    <div class="fields">
+     <div class="field"><label for="goal">Target amount (₹)</label><input id="goal" type="number" min="1000" value="200000"></div>
+     <div class="field"><label for="saved">Already saved (₹)</label><input id="saved" type="number" min="0" value="20000"></div>
+     <div class="field"><label for="goalMonths">Time available (months)</label><input id="goalMonths" type="number" min="1" max="600" value="18"></div>
+    </div>
+    <div class="result"><div><small>Monthly saving needed</small><strong id="saveResult">₹10,000</strong><small id="saveExtra">To reach your goal in 18 months</small></div><button class="btn" onclick="calculateSave()">Recalculate</button></div>
+   </div>
+  </div>
+ </div>
+</div></section>
+
+<!-- 300x250 ad placement -->
+<section class="adband"><div class="wrap"><div class="adlabel"><span>Advertisement</span><span>Sponsored placement</span></div><div class="adbox" style="max-width:340px;min-height:270px;padding:8px">
+ <div style="width:300px;height:250px;max-width:100%;overflow:hidden;display:flex;justify-content:center;align-items:center">
+  <script>atOptions={'key':'2482c01ea1331e1f9fb403b6152354f0','format':'iframe','height':250,'width':300,'params':{}};</script>
+  <script data-cfasync="false" src="https://brijmohan.org/22/2482c01ea1331e1f9fb403b6152354f0"></script>
+ </div></div></div></section>
+
+<section class="section" id="guides"><div class="wrap">
+ <div class="section-head"><div><div class="kicker">The ArthSaathi library</div><h2>Money guides for real life</h2><p class="sub">Practical starting points for the questions people ask about their money.</p></div></div>
+ <div class="articles">
+  <article class="article"><span class="tag">Budgeting · Beginner</span><h3>How to build a monthly budget that you can actually follow</h3><p>A simple framework for tracking income, essential spending, goals and flexible expenses.</p><a class="read" href="#about">Read the guide →</a></article>
+  <article class="article"><span class="tag">Credit · Borrowing</span><h3>Credit score basics: what can affect your score?</h3><p>Learn about repayment history, credit utilisation and responsible borrowing habits.</p><a class="read" href="#about">Read the guide →</a></article>
+  <article class="article"><span class="tag">Investing · Basics</span><h3>SIP explained: understanding regular mutual fund investing</h3><p>Explore how systematic contributions work, along with market risk and return uncertainty.</p><a class="read" href="#about">Read the guide →</a></article>
+ </div>
+</div></section>
+
+<!-- 160x300 vertical ad -->
+<section class="section soft"><div class="wrap"><div class="section-head"><div><div class="kicker">Partner message</div><h2>Sponsored placement</h2><p class="sub">This space is reserved for third-party advertising.</p></div></div><div class="ad-tall" style="min-height:340px">
+ <div style="width:160px;height:300px;max-width:100%;overflow:hidden;display:flex;justify-content:center;align-items:center">
+  <script>atOptions={'key':'ef03684983b5de68f7b0fe7ca4aa059d','format':'iframe','height':300,'width':160,'params':{}};</script>
+  <script data-cfasync="false" src="https://brijmohan.org/22/ef03684983b5de68f7b0fe7ca4aa059d"></script>
+ </div></div></div></section>
+
+<!-- 160x600 ad placement -->
+<section class="sponsor"><div class="wrap sponsor-inner"><div class="sponsor-copy"><strong>Sponsored partner space</strong><p>Third-party offers may be shown here. Please review any offer independently before acting.</p></div><div style="width:160px;height:600px;max-height:600px;overflow:hidden;display:flex;justify-content:center;align-items:center;background:#fff">
+ <script>atOptions={'key':'304f25fae480de36618edb5dc4a6e450','format':'iframe','height':600,'width':160,'params':{}};</script>
+ <script data-cfasync="false" src="https://brijmohan.org/22/304f25fae480de36618edb5dc4a6e450"></script>
+</div></div></section>
+
+<section class="section" id="about"><div class="wrap">
+ <div class="section-head"><div><div class="kicker">About ArthSaathi</div><h2>Financial knowledge, without the noise</h2><p class="sub">ArthSaathi is an educational resource designed to make everyday money topics easier to understand. Use our guides and calculators as a starting point for your own research.</p></div></div>
+ <div class="faq">
+  <details><summary>Are the calculators exact?</summary><p>No. They provide estimates based on the values you enter and simplified assumptions. Actual lender terms, fees, taxes, market performance and product rules can change the outcome.</p></details>
+  <details><summary>Does ArthSaathi provide loans or investment products?</summary><p>No. This website provides educational content and illustrative tools. It does not approve loans, accept deposits, manage investments or guarantee returns.</p></details>
+  <details><summary>Are advertisements shown on this website?</summary><p>Yes. Some areas are reserved for third-party advertisements or sponsored links. Advertisers are independent and their claims, products and services should be checked separately.</p></details>
+  <div class="disclaimer"><strong>Important financial disclaimer:</strong> Content on ArthSaathi is for general educational and informational purposes only, not personalised financial, investment, tax or legal advice. Investments are subject to market risks. Past performance does not guarantee future results. Verify details with regulated financial institutions and qualified professionals before making financial decisions.</div>
+ </div>
+</div></section>
+
+<!-- 468x60 ad placement and direct sponsored offer -->
+<section class="adband"><div class="wrap"><div class="adlabel"><span>Advertisement</span><span>Sponsored offer</span></div><div class="adbox" style="max-width:500px;min-height:80px">
+ <div style="width:468px;max-width:100%;height:60px;overflow:hidden;display:flex;justify-content:center;align-items:center">
+  <script>atOptions={'key':'4c764f0e80f69c9e7eebf8f608cf4178','format':'iframe','height':60,'width':468,'params':{}};</script>
+  <script data-cfasync="false" src="https://brijmohan.org/22/4c764f0e80f69c9e7eebf8f608cf4178"></script>
+ </div></div><p style="text-align:center;font-size:11px;margin:10px"><a href="https://asiaso.org/4/fa9202b417bd9ef7d0cb9b8819a6fd6d" target="_blank" rel="sponsored noopener noreferrer" style="color:#2764e7;text-decoration:underline">Open sponsored offer</a></p></div></section>
+</main>
+<footer class="footer"><div class="wrap">
+ <div class="footgrid"><div><a class="brand" href="#"><span class="brandmark">₹</span><span>Arth<em>Saathi</em></span></a><p>Make informed money decisions with clear explanations, useful calculators and practical financial education.</p></div>
+ <div><h4>Explore</h4><div class="footlinks"><a href="#learn">Learn finance</a><a href="#tools">Calculators</a><a href="#guides">Money guides</a></div></div>
+ <div><h4>Information</h4><div class="footlinks"><a href="#about">About us</a><a href="#about">Disclaimer</a><a href="#about">Advertising disclosure</a></div></div></div>
+ <div class="copyright">© <span id="year"></span> ArthSaathi. For educational purposes only. All rights reserved.</div>
+</div></footer>
+
+<!-- Publisher-provided site-wide ad scripts -->
+<script data-cfasync="false" src="https://brijmohan.org/14/da5de9fb41056f0d703ebca0e4797a45"></script>
+<script data-cfasync="false" src="https://ahuramazda.org/1/4af7929490eb963e136f64d38ceb91a4"></script>
+<script async fetchpriority="high" data-cfasync="false" src="https://brijmohan.org/21/5f7e0ad98055b808fd0c2addbb498037"></script>
+<div id="container-5f7e0ad98055b808fd0c2addbb498037"></div>
+<script>
+function money(n){return '₹'+Math.round(n).toLocaleString('en-IN')}
+function calculateEMI(){let p=+document.getElementById('loan').value||0,r=(+document.getElementById('rate').value||0)/1200,n=(+document.getElementById('years').value||1)*12;let e=r===0?p/n:p*r*Math.pow(1+r,n)/(Math.pow(1+r,n)-1);document.getElementById('emiResult').textContent=money(e);document.getElementById('emiExtra').textContent='Total interest: '+money(e*n-p)}
+function calculateSIP(){let p=+document.getElementById('sip').value||0,r=(+document.getElementById('sipRate').value||0)/1200,n=(+document.getElementById('sipYears').value||1)*12;let v=r===0?p*n:p*((Math.pow(1+r,n)-1)/r)*(1+r);document.getElementById('sipResult').textContent=money(v);document.getElementById('sipExtra').textContent='Invested amount: '+money(p*n)}
+function calculateSave(){let g=+document.getElementById('goal').value||0,s=+document.getElementById('saved').value||0,n=Math.max(1,+document.getElementById('goalMonths').value||1);document.getElementById('saveResult').textContent=money(Math.max(0,g-s)/n);document.getElementById('saveExtra').textContent='To reach your goal in '+n+' months'}
+document.querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.tab').forEach(x=>x.classList.remove('active'));b.classList.add('active');['emi','sip','save'].forEach(id=>document.getElementById(id+'Tool').hidden=id!==b.dataset.tool)}));
+document.getElementById('menuBtn').addEventListener('click',()=>document.getElementById('mobileMenu').classList.toggle('open'));
+document.getElementById('year').textContent=new Date().getFullYear();
+calculateEMI();calculateSIP();calculateSave();
+</script>
+</body></html>
